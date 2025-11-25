@@ -14,10 +14,10 @@ jobs:
           TIME=$(date +"%Y-%m-%d %H:%M:%S")
           curl -X POST \
                -H "Content-Type: application/json" \
-               -d " {
+               -d "{
                  \"msgtype\": \"markdown\",
                  \"markdown\": {
                    \"content\": \"⏰ **定时提醒**\\n> 当前时间：$TIME\\n\\n早生蚝\"
                  }
                }" \
-               "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=${ secrets.WECHAT_KEY }"
+               "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=${{ secrets.WECHAT_KEY }}"
